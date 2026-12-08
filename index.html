@@ -3354,39 +3354,39 @@
     const DEFAULT_REVIEWS = [
       {
         id: 'r1',
-        author: 'Саня',
-        date: 'Сегодня, 13:12',
+        author: 'an52ts',
+        date: 'Вчера, 13:12',
         modelName: 'Вика',
         rating: 5,
         text: 'кайф'
       },
       {
         id: 'r2',
-        author: 'Игорь',
-        date: 'Сегодня, 11:40',
+        author: 'Selaks',
+        date: 'Вчера, 11:40',
         modelName: 'Милана',
         rating: 5,
         text: 'Девочка огонь, фигура бомба. Вечер удался на славу, спасибо)'
       },
       {
         id: 'r3',
-        author: 'Аноним',
-        date: 'Сегодня, 09:05',
+        author: 'TgTonSellet',
+        date: 'Вчера, 09:05',
         modelName: 'Лиза',
         rating: 5,
         text: 'все гуд, пришло быстро'
       },
       {
         id: 'r4',
-        author: 'Вован',
+        author: 'Voejes9',
         date: 'Вчера, 23:48',
         modelName: 'София',
         rating: 5,
-        text: 'Взял приват, вообще не пожалел. Сочная пздц, стоит каждого рубля'
+        text: 'Ахуеееенно'
       },
       {
         id: 'r5',
-        author: 'dima_91',
+        author: 'dima_961',
         date: 'Вчера, 21:15',
         modelName: 'HOT Пак',
         rating: 5,
@@ -3394,7 +3394,7 @@
       },
       {
         id: 'r6',
-        author: 'Олег В.',
+        author: ',Virakell',
         date: 'Вчера, 18:30',
         modelName: 'Валерия',
         rating: 4,
@@ -3402,7 +3402,7 @@
       },
       {
         id: 'r7',
-        author: 'Аноним',
+        author: 'Без юзернейма',
         date: '2 дня назад',
         modelName: 'Вероника',
         rating: 5,
@@ -3410,7 +3410,7 @@
       },
       {
         id: 'r8',
-        author: 'Серега',
+        author: 'Serhio2000',
         date: '2 дня назад',
         modelName: 'Карина',
         rating: 5,
@@ -3418,7 +3418,7 @@
       },
       {
         id: 'r9',
-        author: 'Андрей 43',
+        author: 'AndrSesl',
         date: '3 дня назад',
         modelName: 'Милана',
         rating: 5,
@@ -3426,7 +3426,7 @@
       },
       {
         id: 'r10',
-        author: 'misha_msk',
+        author: 'misha_ms24k',
         date: '3 дня назад',
         modelName: 'Вика',
         rating: 5,
@@ -3434,7 +3434,7 @@
       },
       {
         id: 'r11',
-        author: 'Аноним',
+        author: 'Без юзернейма',
         date: '4 дня назад',
         modelName: 'Архив 2 ТБ',
         rating: 5,
@@ -3442,7 +3442,7 @@
       },
       {
         id: 'r12',
-        author: 'Толян',
+        author: 'TolliBols',
         date: '4 дня назад',
         modelName: 'София',
         rating: 5,
@@ -3458,7 +3458,7 @@
       },
       {
         id: 'r14',
-        author: 'Максим',
+        author: 'Mazila202',
         date: '5 дней назад',
         modelName: 'HOT Пак',
         rating: 5,
@@ -3466,7 +3466,7 @@
       },
       {
         id: 'r15',
-        author: 'Виктор',
+        author: 'Без юзернейма',
         date: '6 дней назад',
         modelName: 'Вероника',
         rating: 5,
@@ -3474,7 +3474,7 @@
       },
       {
         id: 'r16',
-        author: 'Аноним',
+        author: 'BikTon',
         date: 'неделю назад',
         modelName: 'Карина',
         rating: 5,
@@ -3482,7 +3482,7 @@
       },
       {
         id: 'r17',
-        author: 'Жека',
+        author: 'Без юзернейма',
         date: 'неделю назад',
         modelName: 'Валерия',
         rating: 5,
@@ -3490,7 +3490,7 @@
       },
       {
         id: 'r18',
-        author: 'Павел',
+        author: 'Без юзернейма',
         date: 'неделю назад',
         modelName: 'Милана',
         rating: 5,
@@ -4317,6 +4317,11 @@
     initStarPicker();
     renderModels();
     renderReviews();
-  </script>
+     const initialTab = new URLSearchParams(window.location.search).get('tab');
+    if (['catalog', 'free', 'reviews', 'profile'].includes(initialTab)) {
+      switchTab(initialTab, null);
+    }
+
+ </script>
 </body>
 </html>
